@@ -1,8 +1,7 @@
 # Components
 Voor onze website hebben we de volgende punten geïdentificeerd als componenten
-- Navigationbar
-- Chatbot
-- Darktheme knop
-- Carrousel
+- Navigationbar (Duneya)
+- Chatbot (Ivar)
+- Carrousel (Trisjan)
 - Tabelletje (Eliza)
-- Inlogsysteem
+- Inlogsysteem (Emona)
