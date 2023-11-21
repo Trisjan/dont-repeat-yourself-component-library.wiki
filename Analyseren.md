@@ -18,6 +18,15 @@ Een component library is een dus een verzameling van de componenten.
 
 Het doel houdt in dat je als frontender leert hoe je een gedeelte in je site herbruikbaar kan maken. Je leert het dus om het in een component te zetten zodat deze op meerdere pagina's gebruikt kan worden zonder dat je dat stukje code elke keer moet schrijven.
 
+# De framework naar onze keuze
+Wij gaan deze sprint werken met Sveltekit als team om een product te realiseren voor de opdrachtgever.
+
+## Waarom Sveltekit
+
+
+## Voordelen van Sveltekit
+
+
 # Components
 Voor onze website hebben we de volgende punten geïdentificeerd als componenten
 - Navigationbar (Duneya)
