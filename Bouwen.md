@@ -1,0 +1,1 @@
+Bij het bouwen van ons product voor de opdrachtgever hebben wij..
