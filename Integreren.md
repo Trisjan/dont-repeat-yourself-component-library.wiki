@@ -1,0 +1,1 @@
+Om de site live te zetten hebben we Vercel gebruikt.
