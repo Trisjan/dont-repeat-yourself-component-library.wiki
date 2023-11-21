@@ -13,6 +13,10 @@ Een component is dus een onderdeel wat je kan hergebruiken in je code door hem a
 
 Een component library is een dus een verzameling van de componenten. 
 
+# Doel van de opdracht
+> "Je leert hoe je herbruikbare stukken code op een systematische manier ontsluit zodat jij en jouw mede frontenders ze kunnen gebruiken in andere projecten."
+
+Het doel houdt in dat je als frontender leert hoe je een gedeelte in je site herbruikbaar kan maken. Je leert het dus om het in een component te zetten zodat deze op meerdere pagina's gebruikt kan worden zonder dat je dat stukje code elke keer moet schrijven.
 
 # Components
 Voor onze website hebben we de volgende punten geïdentificeerd als componenten
@@ -21,3 +25,11 @@ Voor onze website hebben we de volgende punten geïdentificeerd als componenten
 - Carrousel (Trisjan)
 - Tabelletje (Eliza)
 - Inlogsysteem (Emona)
+
+# Definition of Done (DoD)
+Deze opdracht is done als:
+
+- [ ] je een component library hebt gemaakt.
+- [ ] je hebt gewerkt volgens de verschillende fases van de development-lifecycle
+- [ ] je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)
+- [ ] de website op Github staat en een live url heeft
