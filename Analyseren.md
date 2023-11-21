@@ -61,3 +61,11 @@ Deze opdracht is done als:
 - [ ] je hebt gewerkt volgens de verschillende fases van de development-lifecycle
 - [ ] je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)
 - [ ] de website op Github staat en een live url heeft
+
+# Sprintplanning/standup 20-11-23
+We hebben als team een sprintplanning/standup gehouden om te bespreken hoe we deze sprint te werk gaan. Dit hebben we gedaan om zo structuur te geven aan de sprint en duidelijk te maken waar een ieder aan gaat werken. We hebben de volgende punten besproken:
+- Hoe staat iedereen ervoor na de deeltaak met hun component?
+- Deadline van component integreren van deeltaak naar leertaak
+- Welke framework? (sveltekit)
+- Gebruik van projectboard en goed bijhouden
+- Daily standups houden en deze nastreven
