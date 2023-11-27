@@ -54,6 +54,17 @@ In de vorige sprint heb ik gewerkt aan de uitleengeschiedenis en uitleningen pag
 - De knoppen anders maken
 - Maak een zoek functie om het gebruiksvriendelijker te maken
 
+# Variabele fonts met Css opdracht
+Wij gebruiken de font Poppins en we hebben onze font geanalyseerd op de website [Wakamai Fondue](https://wakamaifondue.com/).
+
+Eigenschappen:
+- 155 KB
+- Geen variabele font
+- 41 Languages support
+- 471 Characters
+- 1059 Glyphs
+- 18 Layout features
+
 # Definition of Done (DoD)
 Deze opdracht is done als:
 
