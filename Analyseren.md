@@ -32,7 +32,7 @@ Voor onze website hebben we de volgende punten geïdentificeerd als componenten
 # User story
 Iedereen heeft een eigen userstory waar hij/zij aan gaat werken deze sprint. De userstories luiden als volgt:
 - Duneya:
-- Ivar:
+- Ivar: "Als oba-lid wil ik op zoveel mogelijk pagina's zo snel mogelijk geholpen worden als ik ergens niet uit kom."
 - Eliza:
 - Emona:
 - Trisjan: "Als gebruiker wil ik een overzicht kunnen zien van mijn uitleengeschiedenis en huidige uitleningen."
