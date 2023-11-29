@@ -82,3 +82,8 @@ We hebben als team een sprintplanning/standup gehouden om te bespreken hoe we de
 - Welke framework? (sveltekit)
 - Gebruik van projectboard en goed bijhouden
 - Daily standups houden en deze nastreven
+
+# Standup week 3
+We hebben als tem een standup gehouden en besproken hoe iedereen er voor staat. We hebben onze components op bord opgeschreven en de volgende punten kwamen er voor uit:
+- Tabel is niet gelukt
+- Dynamisch maken is lastig
