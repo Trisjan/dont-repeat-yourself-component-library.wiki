@@ -55,7 +55,6 @@ In de vorige sprint heb ik gewerkt aan de betalingenpagina en kreeg ik de volgen
 - Tellerstand abonnementen samenvoegen met betalingenpagina
 - Printtegoed en hoeveelheid activiteiten die je nog kan doen ook op de betalingenpagina laten zien.
 
-
 Deze zijn ook [hier](https://github.com/Trisjan/lose-your-head-the-client-case/wiki/testen#feedback-trisjan) te vinden.
 
 # Variabele fonts met Css opdracht
@@ -68,6 +67,8 @@ Eigenschappen:
 - 471 Characters
 - 1059 Glyphs
 - 18 Layout features
+
+Na even checken zagen we dat de OBA gebruik maakt van de 'avenir' font. Deze font kost jammer genoeg geld dus we gebruiken voorlopig nog de 'poppins' font. 
 
 # Definition of Done (DoD)
 Deze opdracht is done als:
