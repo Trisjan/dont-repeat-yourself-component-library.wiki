@@ -41,12 +41,20 @@ Iedereen heeft een eigen userstory waar hij/zij aan gaat werken deze sprint. De 
 In de vorige sprint met de opdrachtgever hebben we de volgende punten per persoon gekregen van de opdrachtgever en zullen we deze sprint aan werken.
 
 ## Trisjan
-In de vorige sprint heb ik gewerkt aan de uitleengeschiedenis en uitleningen pagina en kreeg ik de volgende feedback op mijn website:
+In de vorige sprint heb ik gewerkt aan de uitleengeschiedenis en uitleningen pagina en kreeg ik de volgende feedback op mijn pagina:
 - Graag de uitleningen in een carrousel en niet in 2 rijen zodat je ook per categorie kan laten zien
 - Styling op orde maken
 - Gebruik de oba font
 - De knoppen anders maken
 - Maak een zoek functie om het gebruiksvriendelijker te maken
+
+## Ivar
+In de vorige sprint heb ik gewerkt aan de betalingenpagina en kreeg ik de volgende feedback op mijn pagina:
+- Gebruik ook de oba font
+- Zoeken en contact samenbrengen en meer in beeld brengen (chatbot)
+- Tellerstand abonnementen samenvoegen met betalingenpagina
+- Printtegoed en hoeveelheid activiteiten die je nog kan doen ook op de betalingenpagina laten zien.
+
 
 Deze zijn ook [hier](https://github.com/Trisjan/lose-your-head-the-client-case/wiki/testen#feedback-trisjan) te vinden.
 
