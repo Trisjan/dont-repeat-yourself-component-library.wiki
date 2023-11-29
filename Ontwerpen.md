@@ -9,3 +9,8 @@ Ik heb het design van mijn carrousel gebruikt om deze te ontleden in de atom mol
 Hieronder is de breakdown gezien van het component
 
 ![image](https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/74552944/a01d236e-1dfa-49b4-8d8d-1bf8ef9a6a02)
+
+# Chatbot (Ivar)
+
+## Breakdown
+
