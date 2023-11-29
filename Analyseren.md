@@ -21,12 +21,6 @@ Het doel houdt in dat je als frontender leert hoe je een gedeelte in je site her
 # De framework naar onze keuze
 Wij gaan deze sprint werken met Sveltekit als team om een product te realiseren voor de opdrachtgever.
 
-## Waarom Sveltekit
-
-
-## Voordelen van Sveltekit
-
-
 # Components
 Voor onze website hebben we de volgende punten geïdentificeerd als componenten
 - Navigationbar (Duneya)
