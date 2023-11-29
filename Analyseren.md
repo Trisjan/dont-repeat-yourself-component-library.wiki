@@ -54,6 +54,8 @@ In de vorige sprint heb ik gewerkt aan de uitleengeschiedenis en uitleningen pag
 - De knoppen anders maken
 - Maak een zoek functie om het gebruiksvriendelijker te maken
 
+Deze zijn ook [hier](https://github.com/Trisjan/lose-your-head-the-client-case/wiki/testen#feedback-trisjan) te vinden.
+
 # Variabele fonts met Css opdracht
 Wij gebruiken de font Poppins en we hebben onze font geanalyseerd op de website [Wakamai Fondue](https://wakamaifondue.com/).
 
