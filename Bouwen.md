@@ -2,3 +2,108 @@ Bij het bouwen van ons product voor de opdrachtgever hebben wij ons oude project
 
 # Mappenstructuur ombouw
 Bij het ombouwen van onze project hebben we als eerst de mappenstructuur aangepast. Hierbij hebben we een aantal mappen aangemaakt in de lib folder.
+
+## Oud
+Hier is te zien hoe onze oude mappenstructuur eruit zag. Deze was puur gemaakt uit een paar mappen in de route folder en voor de rest was er niks bijzonders (in de lib folder) op de utils map na.
+
+![image](https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/74552944/c924dd38-4363-4e11-8953-84a76c233c75)
+
+## Nieuw
+Hieronder is onze nieuwe mappenstructuur te zien. Deze mappenstructuur geeft een beter overzicht van wat er gemaakt word en maak het ook makkelijker om aanpassingen te maken op een button die over de hele site gebruikt wordt.
+
+![image](https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/74552944/f1a6ba40-0db7-4ff8-97fa-6d81ae176d77)
+
+
+# Uitleningen en Verlengen pagina (Trisjan)
+Ik (Trisjan) heb gebouwd aan de uitleningen en verlengingen pagina. Deze pagina bestaat (momenteel) uit 2 molecules en 2 atoms.
+
+## Molecules en Atoms
+Op de uitleningen en verlengen pagina had ik origineel een carrousel en tabel staan. Dit waren 2 componenten maar nadat we in week 2 van sprint 16 les kregen over atoms molecules en organisms moest ik deze weer opsplitsen in kleinere componenten zodat de site nog beter beheerbaar is en de code makkelijk te vinden is met deze structuur.
+
+### Carrousel (Officieel een organism)
+Voor de carrousel wilde ik een organism maken die bestond uit molecules maar omdat ik mijn carrousel dynamisch wilde maken is dit mij nog niet gelukt. Als oplossing hiervoor heb ik momenteel van de cards een molecule gemaakt en hierdoor heen geloopt in de page.svelte.
+
+Ik heb dus voor nu de carrousel gemaakt in de page svelte met een loop door de card molecule waardoor ik alle cards in de carrousel te zien krijg. Dit heb ik als volgt gedaan
+
+``` svelte
+<script>
+    import {Button} from '$lib/index'
+    export let bookUrl
+    export let bookTitle
+    export let bookAuthor
+    export let bookInleverdatum
+    export let bookUitleendatum
+    export let buttonText
+</script>
+<article>
+    <img src="{bookUrl}" alt="foto van {bookTitle}" loading="lazy">
+    <section class="info">
+        <p class="p__title">{bookTitle}</p>
+        <p>{bookAuthor}</p>
+        <section class="s__date">
+            <section>
+                <p class="p__title">Uitleendatum:</p>
+                <p>{bookUitleendatum}</p>
+            </section>
+            <section>
+                <p class="p__title">Inleverdatum:</p>
+                <p>{bookInleverdatum}</p>
+            </section>
+        </section>
+        <Button buttonText="verlengen" />
+    </section>
+</article>
+```
+> *Dit is de card molecule
+
+Daarna heb ik deze in de page.svelte gelooped met een for each loop.
+
+```svelte
+<script>
+    import { Card, Navbar, Table, Title, Subtitle, Button } from '$lib/index.js';
+    export let data;
+    // console.log(data)
+</script>
+
+<!-- <Navbar bookImage="https://avatars.githubusercontent.com/u/74552944?v=4"/> -->
+
+<section class="page_section carrousel">
+    <h1>Uitleningen en verlengen</h1>
+    <p>
+        U kunt hier materialen verlengen voor de gebruiksvriendelijke leenperiode van het materiaal. 
+        Deze gaat in op de dag waarop u verlengt. Het is niet zinvol om materialen tweemaal snel achter elkaar te verlengen. 
+        Onze medewerkers kunnen de materialen wel voor een langere periode verlengen, bijvoorbeeld als u op vakantie gaat.
+    </p>
+    <section class="carrousel_section
+    ">
+        {#each data.uitleengeschiedenis1 as book}
+        <Card
+            bookTitle="{book.title}"
+            bookAuthor="{book.author}"
+            bookUrl="{book.image.url}"
+            bookInleverdatum="{book.inleverdatum}"
+            bookUitleendatum="{book.uitleendatum}"
+        >
+        </Card>
+        {/each}
+        <!-- ------------------------------------------- -->
+        <!-- tweede foreach loop vanwege gebrek aan data -->
+        <!-- ------------------------------------------- -->
+        {#each data.uitleengeschiedenis1 as book}
+        <Card
+            bookTitle="{book.title}"
+            bookAuthor="{book.author}"
+            bookUrl="{book.image.url}"
+            bookInleverdatum="{book.inleverdatum}"
+            bookUitleendatum="{book.uitleendatum}"
+            buttonText="verlengen"
+        >
+        </Card>
+        {/each}
+    </section>
+</section>
+```
+> *Dit is de page.svelte
+
+### Table (molecule)
+De table is mij wel gelukt om deze dynamisch te maken met data uit hygraph. Hiervoor heb ik een bron gebruikt van het internet (deze is [hier](https://italo-silva.medium.com/svelte-how-to-create-a-dynamic-table-component-1c7d33a307e3) te vinden). Ik heb hem als volgt opgebouwd
