@@ -106,7 +106,7 @@ Daarna heb ik deze in de page.svelte gelooped met een for each loop.
 > *Dit is de page.svelte
 
 ### Table (molecule)
-De table is mij wel gelukt om deze dynamisch te maken met data uit hygraph. Hiervoor heb ik een bron gebruikt van het internet (deze is [hier](https://italo-silva.medium.com/svelte-how-to-create-a-dynamic-table-component-1c7d33a307e3) te vinden). Ik heb hem als volgt opgebouwd.
+De table is mij wel gelukt om deze dynamisch te maken met data uit hygraph. Hiervoor heb ik een bron gebruikt van het internet (deze is [hier](https://italo-silva.medium.com/svelte-how-to-create-a-dynamic-table-component-1c7d33a307e3) te vinden). Door de afwezigheid van een teamlid heb ik deze opgepakt en heb ik hem als volgt opgebouwd.
 
 Als eerst heb ik er dus een molecule van gemaakt dus daar heb ik een .svelte bestand voor aangemaakt in de molecule folder. Vervolgens heb ik een basic html tabel structuur aangebracht en deze verwerkt in de .svelte bestand. Vervolgens heb ik de tutorial bestudeerd en deze overgenomen in mijn eigen code.
 
