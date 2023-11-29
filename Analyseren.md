@@ -89,4 +89,4 @@ We hebben als tem een standup gehouden en besproken hoe iedereen er voor staat. 
 - Dynamisch maken is lastig
 - Moeite met het opsplitsen naar atoms molecules en organisms
 
-![Foto 29-11-2023 13 30 36](https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/74552944/962bd829-b85c-47ca-aa58-ddae02f397b3)
+<img src="https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/74552944/962bd829-b85c-47ca-aa58-ddae02f397b3" width=80%>
