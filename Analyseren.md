@@ -87,3 +87,6 @@ We hebben als team een sprintplanning/standup gehouden om te bespreken hoe we de
 We hebben als tem een standup gehouden en besproken hoe iedereen er voor staat. We hebben onze components op bord opgeschreven en de volgende punten kwamen er voor uit:
 - Tabel is niet gelukt
 - Dynamisch maken is lastig
+- Moeite met het opsplitsen naar atoms molecules en organisms
+
+![Foto 29-11-2023 13 30 36](https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/74552944/962bd829-b85c-47ca-aa58-ddae02f397b3)
