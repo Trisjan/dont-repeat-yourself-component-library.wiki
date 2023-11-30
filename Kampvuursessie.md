@@ -13,4 +13,5 @@ Ons gezamenlijke doel was persoonlijke ontwikkeling, en we hebben dit bereikt do
 Als team erkennen we de noodzaak van verbetering in communicatie, zoals eerder geconstateerd tijdens de vorige sprint. Dit zien we niet als negatief, maar als een focuspunt voor de toekomst. We geloven dat een strakkere planning en een kritischere houding naar elkaar nodig zijn, omdat we momenteel te toegeeflijk zijn en elkaars taken te gemakkelijk overnemen, wat leidt tot stress. Voor de volgende keer streven we naar gerichtere en striktere communicatie binnen het team.
 
 <img width="644" alt="Schermafbeelding 2023-11-30 om 11 01 48" src="https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/90447045/dfb347ae-8212-4a68-bdfa-2e710e6a2ea0">
+
 (Presentatie voor de eindopdrachtgever Mark Vos, waarin Ivar Trisjan en Emona hun componenten hebben kunnen presenteren. Mark vos erg positief over de resultaten)
