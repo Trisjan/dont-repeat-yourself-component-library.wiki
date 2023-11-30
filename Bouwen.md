@@ -218,7 +218,7 @@ en niet zo
 We hebben voor de sprintreview al onze branches gemerged. Vervolgens linkte we al onze pagina's met de navbar, we waren hier de hele dag mee bezig. Ondanks wat ontbrekende elementen die we op het laatste moment moesten maken, konden we de volgende dag onze site opleveren.
 
 ## Samen onze componenten bouwen en mergen
-<img src="https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/112855849/c7fcec57-0390-481b-8546-15f9ca8e4e66" width="225" height="450"/>
+<img src="https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/112855849/c7fcec57-0390-481b-8546-15f9ca8e4e66" width="200" height="400"/>
 
 <img src="https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/112855849/c50f92cc-2834-4bda-8e8f-bd03330de2ad" width="800" height="550"/>
 
