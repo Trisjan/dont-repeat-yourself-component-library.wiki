@@ -15,3 +15,5 @@ Als team erkennen we de noodzaak van verbetering in communicatie, zoals eerder g
 <img width="644" alt="Schermafbeelding 2023-11-30 om 11 01 48" src="https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/90447045/dfb347ae-8212-4a68-bdfa-2e710e6a2ea0">
 
 (Presentatie voor de eindopdrachtgever Mark Vos, waarin Ivar Trisjan en Emona hun componenten hebben kunnen presenteren. Mark vos erg positief over de resultaten)
+
+### Vul hier alle feedback in van Mark
