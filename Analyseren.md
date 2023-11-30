@@ -48,14 +48,14 @@ In de vorige sprint heb ik gewerkt aan de uitleengeschiedenis en uitleningen pag
 - De knoppen anders maken
 - Maak een zoek functie om het gebruiksvriendelijker te maken
 
+Deze zijn ook [hier](https://github.com/Trisjan/lose-your-head-the-client-case/wiki/testen#feedback-trisjan) te vinden.
+
 ## Ivar
 In de vorige sprint heb ik gewerkt aan de betalingenpagina en kreeg ik de volgende feedback op mijn pagina:
 - Gebruik ook de oba font
 - Zoeken en contact samenbrengen en meer in beeld brengen (chatbot)
 - Tellerstand abonnementen samenvoegen met betalingenpagina
 - Printtegoed en hoeveelheid activiteiten die je nog kan doen ook op de betalingenpagina laten zien.
-
-Deze zijn ook [hier](https://github.com/Trisjan/lose-your-head-the-client-case/wiki/testen#feedback-trisjan) te vinden.
 
 # Variabele fonts met Css opdracht
 Wij gebruiken de font Poppins en we hebben onze font geanalyseerd op de website [Wakamai Fondue](https://wakamaifondue.com/).
