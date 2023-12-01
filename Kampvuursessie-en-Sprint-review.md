@@ -39,3 +39,6 @@ Mark was erg tevreden en enthousiast over mijn componenten en pagina. Hij was er
 ### Ivar
 Ik had mijn component, de chatbot, gepresenteerd aan Mark. Eerst liet ik de ontwerpen zien en vervolgens de live pagina. Hij had de volgende feedback. De chatbot is een goede toevoeging aan de site. Waarom staat het element niet op alle pagina's, en waarom staat het niet op de homepagina? "Je kan op elke pagina vragen hebben en vastlopen. We denken dat de toekomst van navigeren door onze site een soort conversationeel zoeken wordt. Je mag dus heel veel ruimte geven aan de zoekfunctie.".
 Over zoekfunctie gesproken, Mark wil ook een zoekbalk op (net zoals de chatbot) op elke pagina.
+Als een boek niet tevoorschijn komt na een zoekopdracht, wil Mark dat er een functie komt om dat boek op te vragen.
+Deposito is een raar woord, we gaan het vanaf nu 'tegoed' noemen.
+Op de betalingenpagine kunnen tegoed en printtegoed één element worden. Ook tellerstand en activiteiten kunnen samen.
