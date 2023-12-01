@@ -20,12 +20,18 @@ Ik wilde graag beter worden in presenteren omdat ik zelf merk dat ik het altijd 
 Als team erkennen we de noodzaak van verbetering in communicatie, zoals eerder geconstateerd tijdens de vorige sprint. Dit zien we niet als negatief, maar als een focuspunt voor de toekomst. We geloven dat een strakkere planning en een kritischere houding naar elkaar nodig zijn, omdat we momenteel te toegeeflijk zijn en elkaars taken te gemakkelijk overnemen, wat leidt tot stress. Voor de volgende keer streven we naar gerichtere en striktere communicatie binnen het team.
 
 ## Sprint review
+<p align="center">
 <img width="644" alt="Schermafbeelding 2023-11-30 om 11 01 48" src="https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/90447045/dfb347ae-8212-4a68-bdfa-2e710e6a2ea0">
+</p>
 
 (Presentatie voor de eindopdrachtgever Mark Vos, waarin Ivar Trisjan en Emona hun componenten hebben kunnen presenteren. Mark vos erg positief over de resultaten)
 
 ### Trisjan
 Tijdens de presentatie heb ik de componenten Tabel en Carrousel gepresenteerd. Hierbij heb ik verteld over de ontwerpkeuze achter de carrousel. Mark gaf in de vorige sprint aan dat hij een carrousel wilde als overzicht van boeken waar dat praktisch is omdat dat volgens hem een verstandelijkere keuze leek ipv elke keer een rij met 3 boeken en dat telkens onder elkaar. Dit heb ik dus gerealiseerd en gepresenteerd. Daarnaast had hij geen specifieke eisen dus had ik vrije ruimte bij het visuele ontwerp van de carrousel. Ik heb hem verteld dat de Carrousel alleen bedoeld is voor data waarbij je max 10 cards wilt inladen omdat hij anders te lang word om door te scrollen. Bij mijn pagina heb ik het dus gebruikt bij de momentele uitleningen van boeken, dus wat je momenteel in bezit hebt. Ik ga er van uit dat er een maximum zit bij elke oba lid wat ze op 1 moment te gelijk kunnen lenen. Dan weet je dus dat er nooit meer dan een bepaalde hoeveelheid data/cards ingeladen kon worden. Daarnaast had ik een tabel ontworpen omdat een teamlid niet meer hier aan heeft gewerkt dus toen heb ik deze opgepakt om deze alsnog te realiseren in belang van het team. Dit tabel heb ik onder de carrousel toegepast. In de tabel op mijn pagina heb ik de uitleengeschiedenis (alle uitleningen ooit) staan. Mijn idee / ontwerpkeuze hierbij is dat de hoeveelheid boeken bij een fanatieke oba lid snel kan opstapelen naar een grote aantal. Een carrousel is dan niet meer overzichtelijk genoeg en dan komt een tabel heel erg handig uit om een gebruiksvriendelijke overzicht te zien van zoveel data op het scherm.
+
+<p align="center">
+  <img src="https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/74552944/f00af62f-2a16-49ab-b8fa-6da306587952" width=30%>
+</p>
 
 #### Mark tops en tips
 Mark was erg tevreden en enthousiast over mijn componenten en pagina. Hij was erg blij om te zien dat zijn feedback van de vorige keer serieus is genomen en dat deze opgepakt is door mij en gerealiseerd is. Hij vind het daarnaast een mooie uitwerking en is het er mee eens met mijn ontwerpkeuze wat betreft carrousel of tabel en wanneer deze gebruikt moeten worden. Hij vind de vertoonde data goed maar vond wel dat op de carrousel wat minder data vertoond hoeft te worden. Ook vond hij de kleur van de hover niet echt toepasselijk. Hij snapte echter wel waarom ik voor de kleur rood koos maar legde uit dat een rode hover verkeerde gedachtes kan ontwaken bij oba leden (verwijderen van een boek). Daarnaast vind hij de Tabel zeer goed en vind hij alleen dat de volgorde van data anders mag en dat de id weg gelaten mag worden.
