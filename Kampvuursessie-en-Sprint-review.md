@@ -36,4 +36,6 @@ Tijdens de presentatie heb ik de componenten Tabel en Carrousel gepresenteerd. H
 #### Mark tops en tips
 Mark was erg tevreden en enthousiast over mijn componenten en pagina. Hij was erg blij om te zien dat zijn feedback van de vorige keer serieus is genomen en dat deze opgepakt is door mij en gerealiseerd is. Hij vind het daarnaast een mooie uitwerking en is het er mee eens met mijn ontwerpkeuze wat betreft carrousel of tabel en wanneer deze gebruikt moeten worden. Hij vind de vertoonde data goed maar vond wel dat op de carrousel wat minder data vertoond hoeft te worden. Ook vond hij de kleur van de hover niet echt toepasselijk. Hij snapte echter wel waarom ik voor de kleur rood koos maar legde uit dat een rode hover verkeerde gedachtes kan ontwaken bij oba leden (verwijderen van een boek). Daarnaast vind hij de Tabel zeer goed en vind hij alleen dat de volgorde van data anders mag en dat de id weg gelaten mag worden.
 
-### Vul hier alle feedback in van Mark
+### Ivar
+Ik had mijn component, de chatbot, gepresenteerd aan Mark. Eerst liet ik de ontwerpen zien en vervolgens de live pagina. Hij had de volgende feedback. De chatbot is een goede toevoeging aan de site. Waarom staat het element niet op alle pagina's, en waarom staat het niet op de homepagina? "Je kan op elke pagina vragen hebben en vastlopen. We denken dat de toekomst van navigeren door onze site een soort conversationeel zoeken wordt. Je mag dus heel veel ruimte geven aan de zoekfunctie.".
+Over zoekfunctie gesproken, Mark wil ook een zoekbalk op (net zoals de chatbot) op elke pagina.
