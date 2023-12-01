@@ -42,3 +42,6 @@ Over zoekfunctie gesproken, Mark wil ook een zoekbalk op (net zoals de chatbot) 
 Als een boek niet tevoorschijn komt na een zoekopdracht, wil Mark dat er een functie komt om dat boek op te vragen.
 Deposito is een raar woord, we gaan het vanaf nu 'tegoed' noemen.
 Op de betalingenpagine kunnen tegoed en printtegoed één element worden. Ook tellerstand en activiteiten kunnen samen.
+
+### Emona succes
+![IMG_0458](https://github.com/Trisjan/dont-repeat-yourself-component-library/assets/112855849/74833a26-508e-4085-b2e9-59bd89f0946a)
